@@ -1,0 +1,50 @@
+[
+    {
+        "key": 353607,
+        "title": "lag",
+        "body": "<!-- ⚠️⚠️ Do Not Delete This! bug_report_template ⚠️⚠️ -->\n<!-- Please read our Rules of Conduct: https://opensource.microsoft.com/codeofconduct/ -->\n<!-- 🕮 Read our guide about submitting issues: https://github.com/microsoft/vscode/wiki/Submitting-Bugs-and-Suggestions -->\n<!-- 🔎 Search existing issues to avoid creating duplicates. -->\n<!-- 🧪 Test using the latest Insiders build to see if your issue has already been fixed: https://code.visualstudio.com/insiders/ -->\n<!-- 💡 Instead of creating your report here, use 'Report Issue' from the 'Help' menu in VS Code to pre-fill useful information. -->\n<!-- 🔧 Launch with `code --disable-extensions` to check. -->\nDoes this issue occur when all extensions are disabled?: Yes/No\n\n<!-- 🪓 If you answered No above, use 'Help: Start Extension Bisect' from Command Palette to try to identify the cause. -->\n<!-- 📣 Issues caused by an extension need to be reported directly to the extension publisher. The 'Help > Report Issue' dialog can assist with this. -->\n- VS Code Version: \n- OS Version: \n\nSteps to Reproduce:\n\n1. \n2.\n",
+        "label": [
+            "spam"
+        ],
+        "state": "closed",
+        "at": "2026-12-15T13:16:57Z"
+    },
+    {
+        "key": 353605,
+        "title": "Пробник: проверить работу проверки дубликатов и перевода",
+        "body": "Функциональный пробник из сессии диагностики. Ишу не должно быть создано.",
+        "label": [],
+        "state": "closed",
+        "at": "2026-12-15T13:14:33Z"
+    },
+    {
+        "key": 353593,
+        "title": "stroymarket",
+        "body": "<!-- Please search existing issues to avoid creating duplicates -->\n<!-- Please attach logs to help us diagnose your issue -->\n\n- Copilot Chat Extension Version:\n- VS Code Version:\n- OS Version:\n- Feature (e.g. agent/edit/ask mode):\n- Selected model (e.g. GPT 4.1, Claude 3.7 Sonnet):\n- Logs:\n\nSteps to Reproduce:\n\n1.\n2.\n",
+        "label": [
+            "spam"
+        ],
+        "state": "closed",
+        "at": "2026-12-15T11:58:01Z"
+    },
+    {
+        "key": 353569,
+        "title": "my debuging is not working",
+        "body": "### Description\n\n<!-- Please fill in all XXX markers -->\n# Behaviour\n\nXXX\n\n## Steps to reproduce:\n\n1. XXX\n\n<!--\n**After** creating the issue on GitHub, you can add screenshots and GIFs of what is happening. Consider tools like https://www.cockos.com/licecap/, https://github.com/phw/peek or https://www.screentogif.com/ for GIF creation.\n-->\n\n<!-- **NOTE**: Please do provide logs from the Python and Python Debugger Output panel. -->\n# Diagnostic data\n<details>\n\n<summary><code>launch.json</code> configuration\n</summary>\n\n<p>\n\n```\nXXX\n```\n\n</p>\n</details>\n\n<details>\n\n<summary>Output for <code>Python</code> in the <code>Output</code> panel (<code>View</code>→<code>Output</code>, change the drop-down the upper-right of the <code>Output</code> panel to <code>Python</code>)\n</summary>\n\n<p>\n\n```\nXXX\n```\n\n</p>\n</details>\n\n<details>\n\n<summary>Output for <code>Python Debugger</code> in the <code>Output</code> panel (<code>View</code>→<code>Output</code>, change the drop-down the upper-right of the <code>Output</code> panel to <code>Python Debugger</code>)\n</summary>\n\n<p>\n\n```\nXXX\n```\n\n</p>\n</details>\n\n### Issue Details\n\nItem|Value\n---|---\nIssue Category|Bug\nTarget|Visual Studio Code\nRepository|Microsoft/vscode\nVS Code Version|Code 1.150.0 (c1c08d4bc39acf595a956a93846b9cd257d466af, 2026-12-08T21:19:55-08:00)\nOS Version|Windows_NT x64 10.0.26200\n\n<details>\n<summary>System Info</summary>\n\nItem|Value\n---|---\nVS Code Version|Code 1.150.0 (c1c08d4bc39acf595a956a93846b9cd257d466af, 2026-12-08T21:19:55-08:00)\nOS Version|Windows_NT x64 10.0.26200\nCPUs|Intel(R) Core(TM) Ultra 9 275HX (24 x 3072)\nGPU Status|2d_canvas: enabled<br>GPU0: VENDOR= 0x8086, DEVICE=0x7d67 [Intel(R) Graphics], DRIVER_VENDOR=Intel, DRIVER_VERSION=32.0.101.8860 *ACTIVE*<br>GPU1: VENDOR= 0x1414, DEVICE=0x008c [Microsoft Basic Render Driver], DRIVER_VERSION=10.0.26100.9818<br>Machine model name: <br>Machine model version: <br>direct_rendering_display_compositor: disabled_off_ok<br>gpu_compositing: enabled<br>multiple_raster_threads: enabled_on<br>opengl: enabled_on<br>rasterization: enabled<br>raw_draw: disabled_off_ok<br>skia_graphite: disabled_off<br>trees_in_viz: disabled_off<br>video_decode: enabled<br>video_encode: enabled<br>webgl: enabled<br>webgpu: enabled<br>webnn: disabled_off\nLoad (avg)|\nMemory (System)|31.43GB (15.76GB free)\nProcess Argv|--crash-reporter-id 2dc5da6a-2109-4d07-a957-6233481c7e1e\nScreen Reader|yes\nVM|0%\nUser Agent|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.150.0 Chrome/150.0.7871.250 Electron/43.8.13 Safari/537.36\nInstallation pure|true\n\n</details>\n\n<details>\n<summary>Extensions (4)</summary>\n\nName|Identifier|Author|Version\n---|---|---|---\nPython Debugger|ms-python.debugpy|ms-python|2026.7.13341010\nPython|ms-python.python|ms-python|2026.15.2026121401\nPylance|ms-python.vscode-pylance|ms-python|2026.4.103\nPython Environments|ms-python.vscode-python-envs|ms-python|1.46.0\n\nTheme extensions: 9\n\n</details>\n\n<details>\n<summary>A/B Experiments</summary>\n\n```\nvsliv368:30146709\npythonvspyt551cf:31249601\nbinariesv615:30325510\nnativeloc1:31344060\ndwcopilot:31170013\ndwoutputs:31242946\ncopilot_t_ci:31333650\ne5gg6876:31282496\npythonrdcb7:31342333\n6518g693:31463988\naj953862:31281341\nenvsactivate1:31551504\ncloudbuttont:31379625\n3efgi100_wstrepl:31403338\nddidtcf:31399634\nec5jj548:31422691\ncp_cls_t_966_ss:31526232\n4je02754:31466945\n8hhj4413:31478653\ncp_cls_c_1081:31454833\nconptydll_true:31498968\ne9c30283:31461165\n46204921:31447328\nei9d7968:31496641\nchat:31457767\n2d1bi976:31596492\nddid_t:31478206\nhmra_i5g22:31518061\ncp_cls_t_1082:31535311\nlogging_enabled_new:31498466\ndb5d2638:31499441\n56dj4588:31512888\n32d76977:31512328\nha629193:31508444\na1ije391_t:31540920\njbcp_cls_pctr_t:31531130\ncp_intellij_t_nes:31548657\nahp-both-windows:31556933\nihg5j128:31534457\n9gg7f176:31542112\nenable_editor_pane_layout:31569726\nac562147:31564510\n1h923230:31564177\ntreatment-23-1:31555779\nunuse_dynamic_mcp:31555281\n0c1h4866:31566224\nsession-mark-done:31591648\nmulti-root:31593626\nmangle-name-treatment:31572634\natk_rai_validation_enable:31616613\nallow-signed-out:31592042\nintellij_nes_preview_t:31580086\nenable-sandbox:31619625\nissue9151-7215f35b:31597540\nusage_tips_endabled_0911:31587631\ncodex-agent-host-stable-editor:31599810\n9b7i0944:31600022\nskill-budget-30000:31597277\n5a177259:31599157\ni67i8290:31599156\nedbgf432:31599155\na3142beb:31611793\nmsft-auth-on:31593345\nb7df2898:31623235\ncodex-continuation-treatment:31605234\nensemble_enabled:31617485\nvariation8-original-feedback:31600301\nearly-preparation-enabled:31610674\ntreatment-browser-use-plugin-enabled:31622651\n362a2c54:31616739\ndiff-package-wasm:31629956\nccr_pr_nudge_auto_review:1529776\nvsc_wsm_t:1340632\n1g5a5742:1379227\n5i7gb129:1482819\ncanvases-enabled:1476219\nc_ws_f8jhi663:1455089\n2ca6g807:1469189\nprewarm_treatment:1484693\ngithubexp-exposure-services:1484840\ndevaa-treatment:1492396\ndisable-eh-copilot-cli-provider:1525256\nmove-chats-disabled:1501202\ndev-container-state-volume-enabled:1538218\ngithubexp-exposure-kill-switch:1554092\n8c9e8e8a:1535271\n117c29a5:1552479\n0e57130b:1528019\n327a5962:1530572\nwelcome-sign-in-style-button:1530662\nplan-chat-welcome-on:1530669\ncustomization-hint-treatment:1530673\nartifact-integrations-control:1546599\ntypescript-update-skill2-on:1549782\nenable-sandbox:1535815\nearly-preparation-enabled:1535853\ncf5edaf5:1536363\n8245e125:1554656\nwelcome-agents-banner-graduated-banner:1546643\nplan-suggestions-search:1546713\nd4672e2e:1546711\n```\n\n</details>\n\n<!-- generated by issue reporter -->",
+        "label": [
+            "spam"
+        ],
+        "state": "closed",
+        "at": "2026-12-15T09:56:08Z"
+    },
+    {
+        "key": 353537,
+        "title": "ฉันไม่ได้ทำนั้น ปกป้องข้อมูลส่วนตัวบัญชี การแสกนหน้าห้ามให้เอไอบุก รุก เจ้าของเบอร์บัญชีติดคุก ยังไม่สามารถเปิดเผยตัวตนแสกน์ได้ โปรดล็คบัญชีไว้",
+        "body": "<!-- Please search existing issues to avoid creating duplicates -->\n<!-- Please attach logs to help us diagnose your issue -->\n\n- Copilot Chat Extension Version:\n- VS Code Version:\n- OS Version:\n- Feature (e.g. agent/edit/ask mode):\n- Selected model (e.g. GPT 4.1, Claude 3.7 Sonnet):\n- Logs:\n\nSteps to Reproduce:\n\n1.\n2.\nhttps://github.com/microsoft/vscode/issues/351374#issue-6713809867",
+        "label": [
+            "spam"
+        ],
+        "state": "closed",
+        "at": "2026-12-15T01:38:50Z"
+    }
+]
