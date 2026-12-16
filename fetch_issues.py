@@ -1,8 +1,9 @@
 import requests
 import json
 dataset = []
-for page in range(1,4): # Quét trang 1 -> 3
-    url = f"https://api.github.com/repos/microsoft/vscode/issues?state=closed&per_page=10&page={page}"
+for page in range(1,11): # per_page cho phép mỗi page là 100, lấy 1000
+    url = f"https://api.github.com/repos/microsoft/vscode/issues?state=closed&per_page=100&page={page}"
+
     response = requests.get(url) 
     data = response.json()
     for issue in data:
@@ -12,7 +13,7 @@ for page in range(1,4): # Quét trang 1 -> 3
         # cần lọc name thôi bởi vì trong labels có id,name,color,...
         for label in issue["labels"]:
                     label_names.append(label["name"])
-        # chueyern t
+        # tạo 1 dictionary
         record = {
             "key": issue["number"],
             "title": issue["title"],
