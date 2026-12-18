@@ -50,7 +50,7 @@ model_df = df[df["target"].str.len() == 1] # lọc target chỉ có 1 nhãn
 # chuyển list thành string
 model_df["target"] = model_df["target"].str[0]
 
-# bây giờ chúng ta sẽ chia dữ liệu:
+# phân chia dữ liệu:
 from sklearn.model_selection import train_test_split
 
 X = model_df["text"]
@@ -65,4 +65,10 @@ X_train, X_test, y_train, y_test = train_test_split(
 from myalgorithm import fit, transform
 repeater = fit(X_train)
 X_train_vector = transform(X_train, repeater)
-X_text_vector = transform(X_test, repeater)
+X_test_vector = transform(X_test, repeater)
+
+# print ("số từ", len(repeater)) 4356
+# print ("Tập train", len(X_train_vector), len(y_train)) 80 80
+# print ("Tập test", len(X_test_vector), len(y_test)) 21 21
+print("Số chiều train", len(X_train_vector[0]))
+print("Số chiều test", len(X_test_vector[0]))
