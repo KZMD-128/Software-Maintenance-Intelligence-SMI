@@ -1,12 +1,12 @@
 # đếm các text tồn tại
 def fit (document): # tập hợp các văn bản để xây dựng Vocab
     repeater = {}
-    for text in document:
+    for text in document: # mỗi text trong mỗi issue
         tokens = text.split()
-        for token in tokens:
+        for token in tokens: # xét từng chữ trong câu
             if token not in repeater:
                 repeater[token] = 0
-    return repeater
+    return repeater # tìm được
 
 # chuyển đổi text sang vector
 def transform(document, repeater):
@@ -17,18 +17,18 @@ def transform(document, repeater):
         for token in tokens:
             if (token in Xvector):
                 Xvector[token]  += 1
-        vocabulary.append(list(Xvector.values()))
+        vocabulary.append(list(Xvector.values())) # lấy các giá trị của key, sau đó biến nó thành list [1, 2, 3]
     return vocabulary
 
 import math
 
-# ĐÂY LÀ MÔ HÌNH  ONE-VS-REST
+# Mô hình cho Binary Logistic Regression
 def predict(w, X, b):
     tong = 0
     for i in range(len(w)):
         tong += w[i] * X[i]
     tong += b
-    tong = 1/(1 + math.exp(-tong))
+       tong = 1/(1 + math.exp(-tong)) # hàm Sigmoid    
     return tong
 def training(y, X, b, w, learning_rate, epochs = 500):
     w = [0] * len(X[0])
@@ -50,6 +50,22 @@ def training(y, X, b, w, learning_rate, epochs = 500):
         for j in range(len(X[0])):
             dw[j] /= len(X)
             w[j] -= dw[j] * learning_rate
-        db /= len(X)
+        db /= len(X)    
         b -= db * learning_rate
     return w, b
+# Dữ liệu hiện tại chưa đủ khả năng kiểm chứng dự đoán nhiều nhãn mục tiêu -> Ưu tiên softmax.
+def softmax_predict(w, X, b):
+    predict = []
+    list_tong = []
+    for i in range (len(w)): # quét từng hàng w (bug,spam,feature)
+        tong = 0
+        for j in range(len(w[0])): # quét từng cột w (app,crashes,...)
+            tong += X[j] * w[i][j]
+        tong += b[i]
+        list_tong.append(tong) # tạo list [1,2,3] cho tổng để tính sau đó
+    tong_e = 0
+    for i in range(len(w)):
+        tong_e += math.exp(list_tong[i]) # tính tổng e ^ -z 
+    for i in range(len(w)):
+        predict.append(math.exp(list_tong[i])/ tong_e) # tính y = e ^ z / tổng e ^ z(1,2,3,..)
+    return predict
