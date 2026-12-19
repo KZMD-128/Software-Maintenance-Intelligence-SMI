@@ -30,13 +30,13 @@ def predict(w, X, b):
     tong += b
        tong = 1/(1 + math.exp(-tong)) # hàm Sigmoid    
     return tong
-def training(y, X, b, w, learning_rate, epochs = 500):
+def training(y, X, b, learning_rate, epochs = 500):
     w = [0] * len(X[0])
     for i in range (epochs):
         dw = [0] * len(X[0])
         db = 0
         for j in range(len(X)): # quét từng hàng ngang
-            y_predict = predict(w, X[j], b)
+            y_predict = predict(w, X[j], b) # y dự đoán của hàng j , X ở hàng j chạy hết cột
             # loss = - y * math.log(y_predict) - (1 - y) * math.log(1 - y_predict)
             for k in range(len(X[0])): # quét từng cột
                 # mỗi cột đại diện cho 1 dw, 
@@ -54,7 +54,11 @@ def training(y, X, b, w, learning_rate, epochs = 500):
         b -= db * learning_rate
     return w, b
 # Dữ liệu hiện tại chưa đủ khả năng kiểm chứng dự đoán nhiều nhãn mục tiêu -> Ưu tiên softmax.
-def softmax_predict(w, X, b):
+def softmax_predict(w, X, b): 
+    # dự đoán cho toàn bộ target_labels luôn 
+    # cần w để quét từng hàng (2 chiều)
+    # cần X để tính từng tổng (1 chiều)
+    # cần b để tính tổng kết từng hàng
     predict = []
     list_tong = []
     for i in range (len(w)): # quét từng hàng w (bug,spam,feature)
@@ -69,3 +73,22 @@ def softmax_predict(w, X, b):
     for i in range(len(w)):
         predict.append(math.exp(list_tong[i])/ tong_e) # tính y = e ^ z / tổng e ^ z(1,2,3,..)
     return predict
+
+def softmax_training(X, target_labels, y, learning_rate, epochs = 500 ):
+    w = [[0] * len(X[0]) for i in range (len(target_labels))]  # tạo 0 với mỗi hàng dọc, và chiều ngang với mỗi target labels 
+    b = [0] * len(target_labels)  # tạo b với mỗi hàng target labels
+    for i in range (epochs):
+        dw = [0] * len(X[0]) for i in range(len(w))
+        db = 0
+        # để ở đây tại vì tính xét hết 3 cái nhóm luôn.
+        for j in range(len(w)): # xét từng w nhóm (bug, spam, feature)
+            for k in range(len(X)):  # xét từng hàng issues để tính tổng dw
+                y_predict = softmax_predict(w, X[k], b) 
+                # với X[k] dành cho 1 hàng, sau đó vào predict nó sẽ quét cột
+                for e in range(len(X[0])):  # xét từng cột để tính được giá trị của nó  
+                    dw[e] += (y_predict - y[k]) * X[e]
+            for e in range(len(X[0])): # xét chia cho từng  dw        
+                dw[e] /= len(X)
+                db /= len(X)
+                w[e] = w[e] - learning_rate * dw[e]
+                b[e] = b[e] - learning_rate * db
